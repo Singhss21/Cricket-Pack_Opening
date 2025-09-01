@@ -1,0 +1,1122 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "role": "BAT",
+    "team": "IND",
+    "rarity": "Legend",
+    "rating": 97,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 90,
+      "bowlSkill": 73,
+      "fielding": 70,
+      "pace": 93,
+      "spin": 78
+    }
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "role": "BAT",
+    "team": "IND",
+    "rarity": "Legend",
+    "rating": 95,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 77,
+      "bowlSkill": 77,
+      "fielding": 74,
+      "pace": 93,
+      "spin": 73
+    }
+  },
+  {
+    "id": 3,
+    "name": "Jasprit Bumrah",
+    "role": "BOWL",
+    "team": "IND",
+    "rarity": "Legend",
+    "rating": 96,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 91,
+      "bowlSkill": 93,
+      "fielding": 98,
+      "pace": 87,
+      "spin": 72
+    }
+  },
+  {
+    "id": 4,
+    "name": "Ravindra Jadeja",
+    "role": "AR",
+    "team": "IND",
+    "rarity": "Epic",
+    "rating": 92,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 88,
+      "bowlSkill": 83,
+      "fielding": 71,
+      "pace": 70,
+      "spin": 72
+    }
+  },
+  {
+    "id": 5,
+    "name": "KL Rahul",
+    "role": "WK",
+    "team": "IND",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 76,
+      "bowlSkill": 77,
+      "fielding": 86,
+      "pace": 89,
+      "spin": 70
+    }
+  },
+  {
+    "id": 6,
+    "name": "Suryakumar Yadav",
+    "role": "BAT",
+    "team": "IND",
+    "rarity": "Epic",
+    "rating": 91,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 87,
+      "bowlSkill": 76,
+      "fielding": 92,
+      "pace": 90,
+      "spin": 92
+    }
+  },
+  {
+    "id": 7,
+    "name": "Hardik Pandya",
+    "role": "AR",
+    "team": "IND",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 87,
+      "bowlSkill": 83,
+      "fielding": 77,
+      "pace": 84,
+      "spin": 88
+    }
+  },
+  {
+    "id": 8,
+    "name": "Rishabh Pant",
+    "role": "WK",
+    "team": "IND",
+    "rarity": "Rare",
+    "rating": 87,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 78,
+      "bowlSkill": 95,
+      "fielding": 97,
+      "pace": 70,
+      "spin": 94
+    }
+  },
+  {
+    "id": 9,
+    "name": "Shubman Gill",
+    "role": "BAT",
+    "team": "IND",
+    "rarity": "Rare",
+    "rating": 86,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 95,
+      "bowlSkill": 75,
+      "fielding": 92,
+      "pace": 83,
+      "spin": 80
+    }
+  },
+  {
+    "id": 10,
+    "name": "Mohammed Shami",
+    "role": "BOWL",
+    "team": "IND",
+    "rarity": "Rare",
+    "rating": 86,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 78,
+      "bowlSkill": 74,
+      "fielding": 76,
+      "pace": 94,
+      "spin": 80
+    }
+  },
+  {
+    "id": 11,
+    "name": "Kuldeep Yadav",
+    "role": "BOWL",
+    "team": "IND",
+    "rarity": "Rare",
+    "rating": 85,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 73,
+      "bowlSkill": 72,
+      "fielding": 82,
+      "pace": 73,
+      "spin": 81
+    }
+  },
+  {
+    "id": 12,
+    "name": "Axar Patel",
+    "role": "AR",
+    "team": "IND",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 97,
+      "bowlSkill": 81,
+      "fielding": 89,
+      "pace": 78,
+      "spin": 95
+    }
+  },
+  {
+    "id": 13,
+    "name": "Yuzvendra Chahal",
+    "role": "BOWL",
+    "team": "IND",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 71,
+      "bowlSkill": 93,
+      "fielding": 84,
+      "pace": 87,
+      "spin": 73
+    }
+  },
+  {
+    "id": 14,
+    "name": "Ishan Kishan",
+    "role": "WK",
+    "team": "IND",
+    "rarity": "Common",
+    "rating": 79,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 99,
+      "bowlSkill": 82,
+      "fielding": 72,
+      "pace": 87,
+      "spin": 79
+    }
+  },
+  {
+    "id": 15,
+    "name": "Prithvi Shaw",
+    "role": "BAT",
+    "team": "IND",
+    "rarity": "Common",
+    "rating": 78,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 96,
+      "bowlSkill": 90,
+      "fielding": 89,
+      "pace": 98,
+      "spin": 97
+    }
+  },
+  {
+    "id": 16,
+    "name": "Shardul Thakur",
+    "role": "BOWL",
+    "team": "IND",
+    "rarity": "Common",
+    "rating": 78,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 81,
+      "bowlSkill": 88,
+      "fielding": 76,
+      "pace": 92,
+      "spin": 72
+    }
+  },
+  {
+    "id": 17,
+    "name": "Washington Sundar",
+    "role": "AR",
+    "team": "IND",
+    "rarity": "Common",
+    "rating": 77,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 71,
+      "bowlSkill": 91,
+      "fielding": 77,
+      "pace": 94,
+      "spin": 79
+    }
+  },
+  {
+    "id": 18,
+    "name": "Sanju Samson",
+    "role": "WK",
+    "team": "IND",
+    "rarity": "Common",
+    "rating": 80,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 72,
+      "bowlSkill": 97,
+      "fielding": 77,
+      "pace": 97,
+      "spin": 73
+    }
+  },
+  {
+    "id": 19,
+    "name": "Joe Root",
+    "role": "BAT",
+    "team": "ENG",
+    "rarity": "Legend",
+    "rating": 95,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 82,
+      "bowlSkill": 78,
+      "fielding": 84,
+      "pace": 90,
+      "spin": 96
+    }
+  },
+  {
+    "id": 20,
+    "name": "Ben Stokes",
+    "role": "AR",
+    "team": "ENG",
+    "rarity": "Legend",
+    "rating": 94,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 81,
+      "bowlSkill": 75,
+      "fielding": 81,
+      "pace": 81,
+      "spin": 76
+    }
+  },
+  {
+    "id": 21,
+    "name": "Jofra Archer",
+    "role": "BOWL",
+    "team": "ENG",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 91,
+      "bowlSkill": 78,
+      "fielding": 92,
+      "pace": 99,
+      "spin": 91
+    }
+  },
+  {
+    "id": 22,
+    "name": "Jos Buttler",
+    "role": "WK",
+    "team": "ENG",
+    "rarity": "Epic",
+    "rating": 92,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 90,
+      "bowlSkill": 72,
+      "fielding": 89,
+      "pace": 90,
+      "spin": 75
+    }
+  },
+  {
+    "id": 23,
+    "name": "Jonny Bairstow",
+    "role": "WK",
+    "team": "ENG",
+    "rarity": "Rare",
+    "rating": 86,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 87,
+      "bowlSkill": 93,
+      "fielding": 77,
+      "pace": 75,
+      "spin": 84
+    }
+  },
+  {
+    "id": 24,
+    "name": "Moeen Ali",
+    "role": "AR",
+    "team": "ENG",
+    "rarity": "Rare",
+    "rating": 85,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 82,
+      "bowlSkill": 78,
+      "fielding": 99,
+      "pace": 90,
+      "spin": 92
+    }
+  },
+  {
+    "id": 25,
+    "name": "Mark Wood",
+    "role": "BOWL",
+    "team": "ENG",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 87,
+      "bowlSkill": 77,
+      "fielding": 91,
+      "pace": 80,
+      "spin": 96
+    }
+  },
+  {
+    "id": 26,
+    "name": "Jason Roy",
+    "role": "BAT",
+    "team": "ENG",
+    "rarity": "Common",
+    "rating": 79,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 94,
+      "bowlSkill": 94,
+      "fielding": 71,
+      "pace": 77,
+      "spin": 96
+    }
+  },
+  {
+    "id": 27,
+    "name": "Sam Curran",
+    "role": "AR",
+    "team": "ENG",
+    "rarity": "Common",
+    "rating": 80,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 71,
+      "bowlSkill": 95,
+      "fielding": 80,
+      "pace": 82,
+      "spin": 78
+    }
+  },
+  {
+    "id": 28,
+    "name": "Chris Woakes",
+    "role": "BOWL",
+    "team": "ENG",
+    "rarity": "Common",
+    "rating": 80,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 72,
+      "bowlSkill": 76,
+      "fielding": 99,
+      "pace": 88,
+      "spin": 98
+    }
+  },
+  {
+    "id": 29,
+    "name": "Babar Azam",
+    "role": "BAT",
+    "team": "PAK",
+    "rarity": "Legend",
+    "rating": 94,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 92,
+      "bowlSkill": 80,
+      "fielding": 76,
+      "pace": 90,
+      "spin": 85
+    }
+  },
+  {
+    "id": 30,
+    "name": "Shaheen Afridi",
+    "role": "BOWL",
+    "team": "PAK",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 82,
+      "bowlSkill": 98,
+      "fielding": 99,
+      "pace": 90,
+      "spin": 84
+    }
+  },
+  {
+    "id": 31,
+    "name": "Mohammad Rizwan",
+    "role": "WK",
+    "team": "PAK",
+    "rarity": "Epic",
+    "rating": 89,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 74,
+      "bowlSkill": 78,
+      "fielding": 74,
+      "pace": 77,
+      "spin": 93
+    }
+  },
+  {
+    "id": 32,
+    "name": "Shadab Khan",
+    "role": "AR",
+    "team": "PAK",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 87,
+      "bowlSkill": 87,
+      "fielding": 78,
+      "pace": 93,
+      "spin": 88
+    }
+  },
+  {
+    "id": 33,
+    "name": "Haris Rauf",
+    "role": "BOWL",
+    "team": "PAK",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 83,
+      "bowlSkill": 98,
+      "fielding": 88,
+      "pace": 82,
+      "spin": 81
+    }
+  },
+  {
+    "id": 34,
+    "name": "Fakhar Zaman",
+    "role": "BAT",
+    "team": "PAK",
+    "rarity": "Common",
+    "rating": 79,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 77,
+      "bowlSkill": 74,
+      "fielding": 86,
+      "pace": 85,
+      "spin": 72
+    }
+  },
+  {
+    "id": 35,
+    "name": "Kane Williamson",
+    "role": "BAT",
+    "team": "NZ",
+    "rarity": "Legend",
+    "rating": 93,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 94,
+      "bowlSkill": 71,
+      "fielding": 97,
+      "pace": 73,
+      "spin": 74
+    }
+  },
+  {
+    "id": 36,
+    "name": "Trent Boult",
+    "role": "BOWL",
+    "team": "NZ",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 90,
+      "bowlSkill": 75,
+      "fielding": 95,
+      "pace": 91,
+      "spin": 83
+    }
+  },
+  {
+    "id": 37,
+    "name": "Devon Conway",
+    "role": "WK",
+    "team": "NZ",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 89,
+      "bowlSkill": 72,
+      "fielding": 82,
+      "pace": 82,
+      "spin": 89
+    }
+  },
+  {
+    "id": 38,
+    "name": "Daryl Mitchell",
+    "role": "AR",
+    "team": "NZ",
+    "rarity": "Rare",
+    "rating": 85,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 84,
+      "bowlSkill": 86,
+      "fielding": 78,
+      "pace": 87,
+      "spin": 97
+    }
+  },
+  {
+    "id": 39,
+    "name": "Finn Allen",
+    "role": "BAT",
+    "team": "NZ",
+    "rarity": "Common",
+    "rating": 78,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 70,
+      "bowlSkill": 91,
+      "fielding": 93,
+      "pace": 73,
+      "spin": 91
+    }
+  },
+  {
+    "id": 40,
+    "name": "Steve Smith",
+    "role": "BAT",
+    "team": "AUS",
+    "rarity": "Legend",
+    "rating": 94,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 98,
+      "bowlSkill": 87,
+      "fielding": 94,
+      "pace": 78,
+      "spin": 94
+    }
+  },
+  {
+    "id": 41,
+    "name": "Pat Cummins",
+    "role": "BOWL",
+    "team": "AUS",
+    "rarity": "Legend",
+    "rating": 95,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 90,
+      "bowlSkill": 80,
+      "fielding": 73,
+      "pace": 79,
+      "spin": 83
+    }
+  },
+  {
+    "id": 42,
+    "name": "David Warner",
+    "role": "BAT",
+    "team": "AUS",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 75,
+      "bowlSkill": 84,
+      "fielding": 70,
+      "pace": 93,
+      "spin": 98
+    }
+  },
+  {
+    "id": 43,
+    "name": "Mitchell Starc",
+    "role": "BOWL",
+    "team": "AUS",
+    "rarity": "Epic",
+    "rating": 91,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 93,
+      "bowlSkill": 78,
+      "fielding": 86,
+      "pace": 94,
+      "spin": 75
+    }
+  },
+  {
+    "id": 44,
+    "name": "Alex Carey",
+    "role": "WK",
+    "team": "AUS",
+    "rarity": "Rare",
+    "rating": 83,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 86,
+      "bowlSkill": 99,
+      "fielding": 73,
+      "pace": 97,
+      "spin": 90
+    }
+  },
+  {
+    "id": 45,
+    "name": "Marcus Stoinis",
+    "role": "AR",
+    "team": "AUS",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 79,
+      "bowlSkill": 96,
+      "fielding": 90,
+      "pace": 86,
+      "spin": 89
+    }
+  },
+  {
+    "id": 46,
+    "name": "Cameron Green",
+    "role": "AR",
+    "team": "AUS",
+    "rarity": "Rare",
+    "rating": 85,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 76,
+      "bowlSkill": 74,
+      "fielding": 81,
+      "pace": 94,
+      "spin": 75
+    }
+  },
+  {
+    "id": 47,
+    "name": "Usman Khawaja",
+    "role": "BAT",
+    "team": "AUS",
+    "rarity": "Common",
+    "rating": 80,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 87,
+      "bowlSkill": 94,
+      "fielding": 99,
+      "pace": 86,
+      "spin": 99
+    }
+  },
+  {
+    "id": 48,
+    "name": "AB de Villiers",
+    "role": "BAT",
+    "team": "SA",
+    "rarity": "Legend",
+    "rating": 97,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 70,
+      "bowlSkill": 89,
+      "fielding": 80,
+      "pace": 85,
+      "spin": 70
+    }
+  },
+  {
+    "id": 49,
+    "name": "Kagiso Rabada",
+    "role": "BOWL",
+    "team": "SA",
+    "rarity": "Legend",
+    "rating": 93,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 73,
+      "bowlSkill": 99,
+      "fielding": 81,
+      "pace": 98,
+      "spin": 96
+    }
+  },
+  {
+    "id": 50,
+    "name": "Quinton de Kock",
+    "role": "WK",
+    "team": "SA",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 95,
+      "bowlSkill": 79,
+      "fielding": 77,
+      "pace": 71,
+      "spin": 77
+    }
+  },
+  {
+    "id": 51,
+    "name": "Aiden Markram",
+    "role": "AR",
+    "team": "SA",
+    "rarity": "Epic",
+    "rating": 89,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 98,
+      "bowlSkill": 88,
+      "fielding": 72,
+      "pace": 72,
+      "spin": 93
+    }
+  },
+  {
+    "id": 52,
+    "name": "Heinrich Klaasen",
+    "role": "WK",
+    "team": "SA",
+    "rarity": "Rare",
+    "rating": 86,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 85,
+      "bowlSkill": 96,
+      "fielding": 72,
+      "pace": 94,
+      "spin": 87
+    }
+  },
+  {
+    "id": 53,
+    "name": "Anrich Nortje",
+    "role": "BOWL",
+    "team": "SA",
+    "rarity": "Rare",
+    "rating": 85,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 94,
+      "bowlSkill": 74,
+      "fielding": 74,
+      "pace": 91,
+      "spin": 85
+    }
+  },
+  {
+    "id": 54,
+    "name": "David Miller",
+    "role": "BAT",
+    "team": "SA",
+    "rarity": "Rare",
+    "rating": 86,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 87,
+      "bowlSkill": 75,
+      "fielding": 78,
+      "pace": 86,
+      "spin": 97
+    }
+  },
+  {
+    "id": 55,
+    "name": "Temba Bavuma",
+    "role": "BAT",
+    "team": "SA",
+    "rarity": "Common",
+    "rating": 78,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 89,
+      "bowlSkill": 83,
+      "fielding": 76,
+      "pace": 99,
+      "spin": 87
+    }
+  },
+  {
+    "id": 56,
+    "name": "Lasith Malinga",
+    "role": "BOWL",
+    "team": "SL",
+    "rarity": "Legend",
+    "rating": 95,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 94,
+      "bowlSkill": 93,
+      "fielding": 92,
+      "pace": 76,
+      "spin": 92
+    }
+  },
+  {
+    "id": 57,
+    "name": "Angelo Mathews",
+    "role": "AR",
+    "team": "SL",
+    "rarity": "Epic",
+    "rating": 88,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 79,
+      "bowlSkill": 82,
+      "fielding": 91,
+      "pace": 90,
+      "spin": 81
+    }
+  },
+  {
+    "id": 58,
+    "name": "Kusal Mendis",
+    "role": "WK",
+    "team": "SL",
+    "rarity": "Rare",
+    "rating": 83,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 84,
+      "bowlSkill": 98,
+      "fielding": 86,
+      "pace": 84,
+      "spin": 73
+    }
+  },
+  {
+    "id": 59,
+    "name": "Pathum Nissanka",
+    "role": "BAT",
+    "team": "SL",
+    "rarity": "Common",
+    "rating": 78,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 77,
+      "bowlSkill": 77,
+      "fielding": 72,
+      "pace": 80,
+      "spin": 70
+    }
+  },
+  {
+    "id": 60,
+    "name": "Chris Gayle",
+    "role": "BAT",
+    "team": "WI",
+    "rarity": "Legend",
+    "rating": 96,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 88,
+      "bowlSkill": 87,
+      "fielding": 77,
+      "pace": 88,
+      "spin": 77
+    }
+  },
+  {
+    "id": 61,
+    "name": "Andre Russell",
+    "role": "AR",
+    "team": "WI",
+    "rarity": "Legend",
+    "rating": 95,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 70,
+      "bowlSkill": 72,
+      "fielding": 92,
+      "pace": 90,
+      "spin": 71
+    }
+  },
+  {
+    "id": 62,
+    "name": "Nicholas Pooran",
+    "role": "WK",
+    "team": "WI",
+    "rarity": "Epic",
+    "rating": 90,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 77,
+      "bowlSkill": 72,
+      "fielding": 98,
+      "pace": 71,
+      "spin": 97
+    }
+  },
+  {
+    "id": 63,
+    "name": "Jason Holder",
+    "role": "AR",
+    "team": "WI",
+    "rarity": "Epic",
+    "rating": 89,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 80,
+      "bowlSkill": 72,
+      "fielding": 86,
+      "pace": 77,
+      "spin": 78
+    }
+  },
+  {
+    "id": 64,
+    "name": "Alzarri Joseph",
+    "role": "BOWL",
+    "team": "WI",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 91,
+      "bowlSkill": 85,
+      "fielding": 76,
+      "pace": 87,
+      "spin": 74
+    }
+  },
+  {
+    "id": 65,
+    "name": "Shai Hope",
+    "role": "WK",
+    "team": "WI",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 93,
+      "bowlSkill": 99,
+      "fielding": 98,
+      "pace": 88,
+      "spin": 88
+    }
+  },
+  {
+    "id": 66,
+    "name": "Shimron Hetmyer",
+    "role": "BAT",
+    "team": "WI",
+    "rarity": "Common",
+    "rating": 79,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 85,
+      "bowlSkill": 77,
+      "fielding": 95,
+      "pace": 85,
+      "spin": 95
+    }
+  },
+  {
+    "id": 67,
+    "name": "Shakib Al Hasan",
+    "role": "AR",
+    "team": "BAN",
+    "rarity": "Legend",
+    "rating": 92,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 83,
+      "bowlSkill": 76,
+      "fielding": 73,
+      "pace": 73,
+      "spin": 91
+    }
+  },
+  {
+    "id": 68,
+    "name": "Mustafizur Rahman",
+    "role": "BOWL",
+    "team": "BAN",
+    "rarity": "Epic",
+    "rating": 88,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 83,
+      "bowlSkill": 81,
+      "fielding": 83,
+      "pace": 83,
+      "spin": 84
+    }
+  },
+  {
+    "id": 69,
+    "name": "Liton Das",
+    "role": "WK",
+    "team": "BAN",
+    "rarity": "Rare",
+    "rating": 84,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 97,
+      "bowlSkill": 93,
+      "fielding": 71,
+      "pace": 91,
+      "spin": 90
+    }
+  },
+  {
+    "id": 70,
+    "name": "Tamim Iqbal",
+    "role": "BAT",
+    "team": "BAN",
+    "rarity": "Common",
+    "rating": 79,
+    "photoUrl": "",
+    "stats": {
+      "batPower": 90,
+      "bowlSkill": 73,
+      "fielding": 71,
+      "pace": 82,
+      "spin": 93
+    }
+  }
+]
